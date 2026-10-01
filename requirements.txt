@@ -1,0 +1,4 @@
+udsoncan>=1.25
+python-can>=4.4
+can-isotp>=2.0
+pytest>=8.0
